@@ -1,0 +1,43 @@
+# Media files
+media/
+*.mp4
+*.mov
+*.avi
+*.m4v
+*.mp3
+*.wav
+
+# Temporary files
+temp_*.mp4
+temp_*.mp3
+concat_list.txt
+audio_concat.txt
+
+# Generated files
+media_analysis.json
+montage_selection.json
+*_markers.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
